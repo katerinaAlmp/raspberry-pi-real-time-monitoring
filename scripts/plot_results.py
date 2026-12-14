@@ -8,10 +8,12 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 if len(sys.argv) > 1:
     input_file = Path(sys.argv[1])
 else:
-    input_file = Path("metrics_log.txt")
+    input_file = PROJECT_ROOT / "data" / "metrics_log.txt"
 
 if not input_file.exists():
     print(f"ERROR: File not found: {input_file}")
@@ -125,7 +127,7 @@ cpu_for_rate = cpu_pct[1:]
 
 
 
-output_dir = Path("plots")
+output_dir = PROJECT_ROOT / "plots"
 output_dir.mkdir(exist_ok=True)
 
 

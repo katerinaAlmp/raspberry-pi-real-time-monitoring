@@ -1,0 +1,40 @@
+# Compiled C files
+*.o
+*.a
+*.so
+*.out
+
+# Executables
+embedded_projects_pi
+embedded_projects
+
+# Build directories
+build/
+bin/
+obj/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated runtime logs
+/metrics_log.txt
